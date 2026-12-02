@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html data-bs-theme="dark">
 	<head>
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>My CV</title>
 		<link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">		<style>
 			.page-gradient {
 				min-height: 100vh;
@@ -94,40 +96,114 @@
 			</div>
 		</section>
 
+
+		<!-- education -->
 		<section class="container py-5">
+			<h1>Education</h1>
+
+			<div class="col">
+
+				<div class="card glass hover-lift mb-3">
+					<div class="card-body">
+						<h4 class="card-title"><strong>TU Dublin</strong></h4>
+						<p class="card-text">Aptitude for precision and rigor when accepting information and keeping a secure record of personal
+						data(in line with GDPR).</p>
+					</div>
+				</div>
+
+				<div class="card glass hover-lift mb-3">
+					<div class="card-body">
+						<h4 class="card-title"><strong>Liceo Paritario Ugo Foscolo</strong></h4>
+						<p class="card-text">Lorem ipsum</p>
+					</div>
+				</div>
+
+				<div class="card glass hover-lift mb-3">
+					<div class="card-body">
+						<h4 class="card-title"><strong>Liceo Scientifico Augusto Monti</strong></h4>
+						<p class="card-text">Lorem ipsum</p>
+					</div>
+				</div>
 
 
-
-		<div class="row">
-			<div class="card glass hover-lift col">
-				<div class="card-body" data-bs-toggle="dialog" data-bs-target="#messengerDialog">
-					<img src="assets/github.png" class="card-img">
-					<h4 class="card-title">Instant Messenger</h4>
-					<p class="card-text">Instant messenger web app in Django & HTMX</p>
-				</div>
 			</div>
-			<div class="card glass hover-lift col">
-				<div class="card-body">
-					<h4 class="card-title">The Ticket Booth</h4>
-					<p class="card-text">A Django web app for booking theatre tickets.</p>
-				</div>
-			</div>
-			<div class="card glass hover-lift col">
-				<div class="card-body">
-					<h4 class="card-title">imMinipro</h4>
-					<p class="card-text">minipro desktop application powered with ImGui </p>
-				</div>
-			</div>
-			<div class="card glass hover-lift col">
-				<div class="card-body">
-					<h4 class="card-title">Hive</h4>
-					<p class="card-text">A Godot Mono game replicating the Hive board game </p>
-				</div>
-			</div>
-		</div>
-
 		</section>
 
+
+
+		<!-- experience -->
+		<section class="container py-5">
+			<h1>Experience</h1>
+
+			<div class="col">
+
+				<div class="card glass hover-lift mb-3">
+					<div class="card-body">
+						<h4 class="card-title"><strong>Election Bookkeeper</strong></h4>
+						<p class="card-text">Aptitude for precision and rigor when accepting information and keeping a secure record of personal
+						data(in line with GDPR).</p>
+					</div>
+				</div>
+
+				<div class="card glass hover-lift mb-3">
+					<div class="card-body">
+						<h4 class="card-title"><strong>Maths & Programming Tutor</strong></h4>
+						<p class="card-text">Lorem ipsum</p>
+					</div>
+				</div>
+
+			</div>
+		</section>
+
+
+
+		<!-- projects -->
+		<section class="container py-5">
+			<h1>Projects</h1>
+
+			<div class="row row-cols-1 sm:row-cols-2 lg:row-cols-4 g-4">
+				<div class="col">
+					<div class="card glass hover-lift h-100">
+						<div class="card-body" data-bs-toggle="dialog" data-bs-target="#messengerDialog">
+							<img class="ratio ratio-1x1" src="assets/messenger.png" class="card-img">
+							<h4 class="card-title"><strong>Instant Messenger</strong></h4>
+							<p class="card-text">Instant messenger web app in Django & HTMX</p>
+						</div>
+					</div>
+				</div>
+
+				<div class="col">
+					<div class="card glass hover-lift h-100">
+						<div class="card-body">
+							<img class="ratio ratio-1x1" src="assets/cinema.png" class="card-img">
+							<h4 class="card-title"><strong>The Ticket Booth</strong></h4>
+							<p class="card-text">A Django web app for booking theatre tickets.</p>
+						</div>
+					</div>
+				</div>
+
+				<div class="col">
+					<div class="card glass hover-lift h-100">
+						<div class="card-body">
+							<img class="ratio ratio-1x1" src="assets/imMinipro.svg" class="card-img">
+							<h4 class="card-title"><strong>imMinipro</strong></h4>
+							<p class="card-text">Minipro desktop application powered with ImGui</p>
+						</div>
+					</div>
+				</div>
+
+				<div class="col">
+					<div class="card glass hover-lift h-100">
+						<div class="card-body">
+							<img class="ratio ratio-1x1" src="assets/hive.png" class="card-img">
+							<h4 class="card-title"><strong>Hive</strong></h4>
+							<p class="card-text">A Godot Mono game replicating the Hive board game</p>
+						</div>
+					</div>
+				</div>
+			</div>
+
+		</section>
 
 		<dialog class="dialog dialog-slide-down" id="messengerDialog" aria-labelledby="exampleDialogLabel">
 			<div class="dialog-header">
@@ -139,6 +215,49 @@
 				<p>This is a native dialog element. It uses the browser’s built-in modal behavior for accessibility and focus management.</p>
 			</div>
 		</dialog>
+
+		<dialog class="dialog dialog-slide-down" id="ticketboothDialog" aria-labelledby="exampleDialogLabel">
+			<div class="dialog-header">
+				<h1 class="dialog-title" id="exampleDialogLabel">Instant Messenger</h1>
+				<button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close"></button>
+			</div>
+
+			<div class="dialog-body">
+				<p>This is a native dialog element. It uses the browser’s built-in modal behavior for accessibility and focus management.</p>
+			</div>
+		</dialog>
+
+
+		<dialog class="dialog dialog-slide-down" id="imMiniproDialog" aria-labelledby="exampleDialogLabel">
+			<div class="dialog-header">
+				<h1 class="dialog-title" id="exampleDialogLabel">Instant Messenger</h1>
+				<button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close"></button>
+			</div>
+
+			<div class="dialog-body">
+				<p>This is a native dialog element. It uses the browser’s built-in modal behavior for accessibility and focus management.</p>
+			</div>
+		</dialog>
+
+		<dialog class="dialog dialog-slide-down" id="hiveDialog" aria-labelledby="exampleDialogLabel">
+			<div class="dialog-header">
+				<h1 class="dialog-title" id="exampleDialogLabel">Instant Messenger</h1>
+				<button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close"></button>
+			</div>
+
+			<div class="dialog-body">
+				<p>This is a native dialog element. It uses the browser’s built-in modal behavior for accessibility and focus management.</p>
+			</div>
+		</dialog>
+
+
+
+
+		<div>
+			<img src="assets/noai.png" height="32" width="32">
+		</div>
+
+
 
 
 		<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>	</body>
