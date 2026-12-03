@@ -6,7 +6,7 @@
 		<link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">		<style>
 			.glass {
 				background: rgba(255, 255, 255, 0.05);
-				backdrop-filter: blur(32px);
+				backdrop-filter: blur(64px);
 				-webkit-backdrop-filter: blur(4px);
 				border-radius: 1rem;
 			}
@@ -49,6 +49,13 @@
 				height: calc(100vh + var(--parallax-travel));
 				object-fit: cover;
 				z-index: 0;
+				animation: video-parallax linear both;
+				animation-timeline: scroll(root);
+			}
+
+			@keyframes video-parallax {
+				from { transform: translateY(0); }
+				to   { transform: translateY(calc(-1 * var(--parallax-travel))); }
 			}
 
 			.video-background .content {
