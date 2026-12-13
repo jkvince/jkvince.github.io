@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->
+
+<svg
+   width="800"
+   height="800"
+   viewBox="0 0 48 48"
+   version="1.1"
+   id="svg3"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs3" />
+  <title
+     id="title1">dark-mode</title>
+  <g
+     id="Layer_2"
+     data-name="Layer 2">
+    <g
+       id="Icons">
+      <g
+         id="g3">
+        <rect
+           width="48"
+           height="48"
+           fill="none"
+           id="rect1"
+           x="0"
+           y="0" />
+        <g
+           id="g2">
+          <ellipse
+             style="fill:#f9f9f9;stroke-width:0.104659"
+             id="path3"
+             cx="23.927671"
+             cy="23.859818"
+             rx="20.002436"
+             ry="19.317757" />
+          <path
+             d="M 14,24 A 10,10 0 0 0 24,34 V 14 A 10,10 0 0 0 14,24 Z"
+             id="path1" />
+          <path
+             d="M 24,2 A 22,22 0 1 0 46,24 21.9,21.9 0 0 0 24,2 Z M 6,24 A 18.1,18.1 0 0 1 24,6 v 8 a 10,10 0 0 1 0,20 v 8 A 18.1,18.1 0 0 1 6,24 Z"
+             id="path2" />
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

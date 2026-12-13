@@ -1,2 +1,43 @@
-<?xml version="1.0" encoding="utf-8"?><!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->
-<svg xmlns="http://www.w3.org/2000/svg" class="icon" style="width: 1em;height: 1em;vertical-align: middle;fill: #000000;overflow: hidden;" version="1.1" viewBox="0 0 1024 1024"><path d="M896 170.688c23.552 0 42.688 19.072 42.688 42.624v597.376a42.688 42.688 0 0 1-42.688 42.624H128a42.688 42.688 0 0 1-42.688-42.624V213.312c0-23.552 19.136-42.624 42.688-42.624h768z m-42.688 185.216L546.88 528c-22.592 10.304-47.36 10.304-69.76 0L170.624 355.84V768h682.688V355.84z m0-99.904H170.688v2.24L512 448.896l341.312-190.72V256z" fill="#1A202E" /></svg>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->
+
+<svg
+   class="icon"
+   style="overflow:hidden;fill:#000000"
+   version="1.1"
+   viewBox="0 0 853.375 682.625"
+   id="svg1"
+   width="853.375"
+   height="682.625"
+   sodipodi:docname="email.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     showgrid="false">
+    <inkscape:page
+       x="0"
+       y="0"
+       width="853.375"
+       height="682.625"
+       id="page2"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1" />
+  <path
+     d="m 810.68788,-0.001875 c 23.55199,0 42.68799,19.07 42.68799,42.63 V 639.99813 a 42.688,42.688 0 0 1 -42.68799,42.63 H 42.687875 a 42.688,42.688 0 0 1 -42.68799999999,-42.63 V 42.628125 c 0,-23.56 19.13599999999,-42.63 42.68799999999,-42.63 z m -42.688,185.220005 -306.432,172.09 c -22.592,10.31 -47.36,10.31 -69.76,0 l -306.496005,-172.16 v 412.16 H 767.99988 v -412.16 z m 0,-99.910005 H 85.375875 v 2.24 L 426.68788,278.20813 767.99988,87.488125 Z"
+     fill="#1A202E"
+     id="path1"
+     style="display:inline;fill:#0d6efd;fill-opacity:1;fill-rule:nonzero" />
+</svg>
